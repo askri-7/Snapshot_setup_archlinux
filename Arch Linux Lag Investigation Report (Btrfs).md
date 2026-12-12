@@ -1,6 +1,6 @@
 # Arch Linux Lag Investigation Report (Btrfs)
 
-By karappo, 12 December 2026
+
 
 ## 1. Short summary
 

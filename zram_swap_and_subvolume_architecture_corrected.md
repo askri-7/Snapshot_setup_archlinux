@@ -1,6 +1,4 @@
-# 💾 Memory, Swap & Subvolume Architecture (corrected)
-
-Last verified: 12 December 2026, after the lag investigation.
+# 💾 Memory, Swap & Subvolume Architecture 
 
 This note covers three things: how compressed swap (zram) works on this Arch install, why the Btrfs subvolumes are split the way they are, and what really caused the "swollen" system and the hangs. The first version of this note blamed snapshot count and a small zram. The investigation showed the real cause was different (see Part 3), so the wrong parts are fixed here and marked.
 
