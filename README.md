@@ -1,4 +1,4 @@
-![Arch Linux](./arch_logo.png)
+![Arch Linux](assets/arch_logo.png)
 
 # Snapshot Setup on Arch Linux
 
@@ -11,10 +11,10 @@ This repo started from a personal experience — I set up snapshots on my Arch L
 ### 📖 [Arch Linux: Snapper Setup Guide](./Arch%20Linux_%20Snapper%20Setup%20Guide.md)
 A practical step-by-step guide to setting up Snapper for automatic snapshots on Arch Linux with a btrfs filesystem.
 
-### 🌲 [How Btrfs Works](./btrfs_explained.md)
+### 🌲 [How Btrfs Works](assets/btrfs_explained.md)
 A deep dive into btrfs internals — how it manages data, what copy-on-write really means, how the tree structure works, and how snapshots are handled at the filesystem level.
 
-### 🔍 [What Is a B-Tree](./btree.md)
+### 🔍 [What Is a B-Tree](assets/btree.md)
 A general explanation of B-trees — the data structure that btrfs (and most databases) are built on. Covers the key characteristics.
 
 ---
